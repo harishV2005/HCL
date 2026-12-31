@@ -1,0 +1,5 @@
+# Created at 2026-12-31T12:25:50.099
+Boot Manifest-JAR contains absolute paths in classpath 'D:\hcl-assignment\HCL\ASSIGNMENT-4\Q9_CrossBrowser_Parallel\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.hcl.q1.DynamicLocatorTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.47 s -- in com.hcl.q1.DynamicLocatorTest

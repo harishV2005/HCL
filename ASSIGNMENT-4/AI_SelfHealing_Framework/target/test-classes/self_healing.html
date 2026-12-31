@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Self-Healing Demo</title>
+</head>
+<body>
+    <h2>E-Commerce Checkout (Updated UI)</h2>
+    <!-- Old ID was 'old_checkout_btn', updated to 'new_pay_btn' -->
+    <button id="new_pay_btn" data-testid="checkout-action" onclick="completeCheckout()">Checkout</button>
+    <p id="checkoutStatus"></p>
+    <script>
+        function completeCheckout() {
+            document.getElementById("checkoutStatus").textContent = "Checkout Completed";
+        }
+    </script>
+</body>
+</html>

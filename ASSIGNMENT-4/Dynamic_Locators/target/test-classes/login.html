@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Login</title>
+</head>
+
+<body>
+    <h2>Online Shopping Login</h2>
+    <input type="text" id="username" placeholder="Username" value="student_user" />
+    <input type="password" id="password" placeholder="Password" value="pass123" />
+    <button type="button" class="btn-primary" onclick="handleLogin()">Login</button>
+    <p id="status"></p>
+
+    <script>
+        const randomNum = Math.floor(100 + Math.random() * 900);
+        const btn = document.querySelector("button.btn-primary");
+        btn.id = "login_btn_" + randomNum;
+
+        function handleLogin() {
+            document.getElementById("status").textContent = "Login Successful with ID: " + btn.id;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+2026-12-31 12:25:17 INFO  com.hcl.q8.CustomTestListener - Suite Started: ReportingSuite
+2026-12-31 12:25:18 INFO  com.hcl.q8.FailureHandlingTest - Loaded sample page
+2026-12-31 12:25:18 WARN  com.hcl.q8.FailureHandlingTest - Caught expected NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#nonExistentElement"}
+  (Session info: chrome=159.0.8154.113)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f756afeb1fe42c14612719f0627d9c61, findElement {using=id, value=nonExistentElement}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\haris\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59095}, goog:processID: 12060, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59095/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f756afeb1fe42c14612719f0627d9c61
+2026-12-31 12:25:20 INFO  com.hcl.q8.CustomTestListener - Screenshot saved at: D:\hcl-assignment\HCL\ASSIGNMENT-4\Q8_Listeners_Logging_Reporting\target\screenshots\handled_failure.png
+2026-12-31 12:25:20 INFO  com.hcl.q8.CustomTestListener - TEST PASSED: testExceptionHandlingAndScreenshotCapture
+2026-12-31 12:25:20 INFO  com.hcl.q8.CustomTestListener - Suite Finished: ReportingSuite

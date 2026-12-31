@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Policy Details</title>
+</head>
+<body>
+    <h2>Policy Information</h2>
+    <iframe id="customerFrame" srcdoc="<p id='custInfo'>Customer: Priya Sharma | Policy: POL-9876</p>"></iframe>
+    <br><br>
+    <button id="deletePolicyBtn" onclick="confirmDelete()">Delete Policy</button>
+    <p id="deleteStatus"></p>
+
+    <script>
+        function confirmDelete() {
+            if (confirm("Are you sure you want to delete this policy?")) {
+                document.getElementById("deleteStatus").textContent = "Policy Deleted Successfully";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ECommercePOMSuite">
+    <test name="OrderFlowTest">
+        <classes>
+            <class name="com.hcl.q7.tests.ECommerceOrderTest"/>
+        </classes>
+    </test>
+</suite>

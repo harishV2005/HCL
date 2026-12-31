@@ -1,0 +1,5 @@
+# Created at 2026-12-31T12:24:10.442
+Boot Manifest-JAR contains absolute paths in classpath 'D:\hcl-assignment\HCL\ASSIGNMENT-4\Q4_Complex_Web_Forms\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

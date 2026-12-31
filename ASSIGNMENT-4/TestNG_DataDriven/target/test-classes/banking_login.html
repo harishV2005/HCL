@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Banking Login</title>
+</head>
+<body>
+    <h2>Banking Login</h2>
+    <input type="text" id="username" />
+    <input type="password" id="password" />
+    <button id="loginBtn" onclick="login()">Login</button>
+    <p id="msg"></p>
+    <script>
+        function login() {
+            const u = document.getElementById("username").value;
+            const p = document.getElementById("password").value;
+            document.getElementById("msg").textContent = (u === "admin" && p === "admin123") ? "Welcome" : "Invalid Credentials";
+        }
+    </script>
+</body>
+</html>

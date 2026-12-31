@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Store</title>
+</head>
+<body>
+    <div id="loginSection">
+        <input type="text" id="user" placeholder="Username" />
+        <button id="loginBtn" onclick="doLogin()">Login</button>
+    </div>
+    <div id="shopSection" style="display:none;">
+        <input type="text" id="searchBox" placeholder="Search product" />
+        <button id="searchBtn" onclick="doSearch()">Search</button>
+        <div id="productCard" style="display:none;">
+            <span id="productName">Laptop</span>
+            <button id="addToCartBtn" onclick="addToCart()">Add to Cart</button>
+        </div>
+        <button id="payBtn" style="display:none;" onclick="confirmOrder()">Pay Now</button>
+        <p id="orderConfirmation"></p>
+    </div>
+    <script>
+        function doLogin() {
+            document.getElementById("loginSection").style.display = "none";
+            document.getElementById("shopSection").style.display = "block";
+        }
+        function doSearch() {
+            document.getElementById("productCard").style.display = "block";
+        }
+        function addToCart() {
+            document.getElementById("payBtn").style.display = "inline-block";
+        }
+        function confirmOrder() {
+            document.getElementById("orderConfirmation").textContent = "Order Confirmed: #ORD-2026";
+        }
+    </script>
+</body>
+</html>

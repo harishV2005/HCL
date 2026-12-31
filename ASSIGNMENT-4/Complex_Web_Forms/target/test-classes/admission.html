@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Admission Portal</title>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+    <form id="admissionForm">
+        Student Name: <input type="text" id="studentName" /><br><br>
+        Gender:
+        <input type="radio" name="gender" id="male" value="Male" /> Male
+        <input type="radio" name="gender" id="female" value="Female" /> Female<br><br>
+        Department:
+        <select id="department" onchange="enableSkills()">
+            <option value="">--Select--</option>
+            <option value="CSE">Computer Science</option>
+            <option value="ECE">Electronics</option>
+        </select><br><br>
+        Skills:
+        <input type="checkbox" class="skill" id="skillJava" value="Java" disabled /> Java
+        <input type="checkbox" class="skill" id="skillSelenium" value="Selenium" disabled /> Selenium<br><br>
+        Upload Certificate: <input type="file" id="certificateUpload" /><br><br>
+        <button type="button" id="submitBtn" onclick="submitForm()">Submit</button>
+    </form>
+    <p id="result"></p>
+
+    <script>
+        function enableSkills() {
+            const dept = document.getElementById("department").value;
+            const skills = document.querySelectorAll(".skill");
+            skills.forEach(cb => cb.disabled = (dept !== "CSE"));
+        }
+        function submitForm() {
+            const name = document.getElementById("studentName").value;
+            document.getElementById("result").textContent = "Registration Submitted for " + name;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [CrossBrowserSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="2" parallel="tests" name="EdgeTest(failed)" verbose="0">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="com.hcl.q9.CrossBrowserTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testEmployeePortalTitle"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hcl.q9.CrossBrowserTest -->
+    </classes>
+  </test> <!-- EdgeTest(failed) -->
+</suite> <!-- Failed suite [CrossBrowserSuite] -->
